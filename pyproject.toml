@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "privasort"
+version = "0.1.0"
+description = "用本地视觉模型给敏感文件分类——内容从不离开你的电脑"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "cecicxy"}]
+keywords = ["privacy", "vision-llm", "ollama", "file-organizer", "local-ai", "document-classification"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Operating System :: MacOS",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/cecicxy/privasort"
+
+[project.scripts]
+privasort = "privasort.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["privasort*"]

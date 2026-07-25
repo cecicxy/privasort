@@ -1,0 +1,10 @@
+# privasort 只用 Python 标准库，无需 pip 安装任何包。
+#
+# 运行时依赖（本机命令行工具）：
+#   - ollama          本地视觉模型服务   https://ollama.com
+#   - pdftoppm        PDF 转图片          (poppler: brew install poppler)
+#   - sips            HEIC 等图片归一化    (macOS 自带)
+#   - soffice         Office 文档转 PDF   (LibreOffice: brew install --cask libreoffice)
+#
+# 拉取默认视觉模型：
+#   ollama pull qwen2.5vl:7b
